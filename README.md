@@ -16,6 +16,12 @@ Cloner le projet  et aller dans dans le dossier `app-non-sup-alpha-em`
 ```
 pip install uv
 ```
+## Synchroniser l'environnement virtuel
+
+```
+uv sync
+```
+
 
 ## Faire tourner le projet 
 
