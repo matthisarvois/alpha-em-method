@@ -20,5 +20,5 @@ pip install uv
 ## Faire tourner le projet 
 
 ```
-uv run main.py
+uv run streamlit run src/frontend/main.py
 ```
